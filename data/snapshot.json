@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:29:45Z",
+ "generated_at": "2026-12-17T10:47:03Z",
  "source": "https://signalwire.trust.pagerduty.com/posts/dashboard",
  "page": {
   "name": "SignalWire Status",
@@ -133,7 +133,9 @@
   {
    "description": "all good",
    "id": "PEDAX7G",
+   "is_downtime": false,
    "is_featured": false,
+   "is_impacting": false,
    "layout_settings": {
     "key": "incident/severity/all_good"
    },
@@ -146,7 +148,9 @@
   {
    "description": "minor",
    "id": "PB4PWVT",
+   "is_downtime": true,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "incident/severity/minor"
    },
@@ -159,7 +163,9 @@
   {
    "description": "major",
    "id": "PXV1VG3",
+   "is_downtime": true,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "incident/severity/major"
    },
@@ -172,7 +178,9 @@
   {
    "description": "operational",
    "id": "PTIDV3D",
+   "is_downtime": false,
    "is_featured": false,
+   "is_impacting": false,
    "layout_settings": {
     "key": "incident/impacts/operational"
    },
@@ -185,7 +193,9 @@
   {
    "description": "partial outage",
    "id": "PQ9SURQ",
+   "is_downtime": true,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "incident/impacts/partial_outage"
    },
@@ -198,7 +208,9 @@
   {
    "description": "outage",
    "id": "P9A4TC0",
+   "is_downtime": true,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "incident/impacts/outage"
    },
@@ -256,7 +268,9 @@
   {
    "description": "all good",
    "id": "PHBTRI4",
+   "is_downtime": false,
    "is_featured": false,
+   "is_impacting": false,
    "layout_settings": {
     "key": "maintenance/severity/all_good"
    },
@@ -269,7 +283,9 @@
   {
    "description": "maintenance",
    "id": "PE25R5E",
+   "is_downtime": false,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "maintenance/severity/maintenance"
    },
@@ -282,7 +298,9 @@
   {
    "description": "operational",
    "id": "PASHQTR",
+   "is_downtime": false,
    "is_featured": false,
+   "is_impacting": false,
    "layout_settings": {
     "key": "maintenance/impacts/operational"
    },
@@ -295,7 +313,9 @@
   {
    "description": "maintenance",
    "id": "PWGWPE1",
+   "is_downtime": false,
    "is_featured": true,
+   "is_impacting": true,
    "layout_settings": {
     "key": "maintenance/impacts/maintenance"
    },
